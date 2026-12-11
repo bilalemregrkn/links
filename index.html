@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilal Emre Gürkan links</title>
+<meta name="claude:search" content="A personal link-in-bio page for an indie game developer. Six tall coloured panels stand side by side (stacked as wide bands on a phone held upright), each with a big head-and-shoulders portrait and a link below it: YouTube, App Store, Google Play, GitHub, Instagram and a Play developer page, with LinkedIn and Medium in a smaller second row. Hovering or tapping a panel brings its character forward. Similar to a Linktree or bio.link page, styled like a cartoon game menu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Paytone+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a cheerful game-studio front door, loud but tidy
+   IDEA the character-select screen of a game: one tall lit booth per link, a portrait in each
+   PICTURE six panels in a row, each with a large bust (placeholders until the real portraits come)
+   COLOUR Cheer Stack night #120c24 ground; panels in the game's red, teal, gold, purple, pink, deep teal
+   TYPE Paytone One for the name and labels, Baloo 2 for text (the game's own fonts)
+   LAYOUT laptop: title on top, six panels across; phone: title, then a 2-column grid of panels */
+:root{color-scheme:dark;--bg:#120c24;--ink:#fff8ee;--soft:#cbb5ea}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.5 "Baloo 2",system-ui,sans-serif;overflow-x:clip;min-height:100svh;display:flex;flex-direction:column;
+  background:radial-gradient(120% 60% at 50% 0%,#2a1a52 0%,var(--bg) 60%) var(--bg)}
+header{text-align:center;padding:clamp(28px,5vw,56px) 16px clamp(18px,3vw,32px)}
+h1{font:400 clamp(34px,6vw,60px)/1.05 "Paytone One",system-ui,sans-serif;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.lead{margin:10px 0 0;color:var(--soft);font-size:clamp(16px,2vw,19px);font-weight:500}
+.lead b{color:#ffc94a;font-weight:700}
+main{flex:1;display:flex;padding:0 max(3vw,16px) 24px}
+.row{list-style:none;margin:0 auto;padding:0;display:flex;gap:10px;width:100%;max-width:1240px;height:clamp(420px,64vh,620px)}
+.row li{flex:1 1 0;display:flex;transition:flex-grow .35s ease}
+.p{--c:#19b3a1;--d:#0f7f72;--l:#6fe0d2;flex:1;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+  text-decoration:none;color:var(--ink);border-radius:22px;overflow:hidden;isolation:isolate;
+  background:linear-gradient(180deg,var(--c) 0%,var(--d) 100%);box-shadow:inset 0 3px 0 var(--l),inset 0 -6px 0 rgba(0,0,0,.18);
+  -webkit-tap-highlight-color:transparent;outline:none}
+.p::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.5) 0 2px,transparent 2px 22px)}
+.p::after{content:"";position:absolute;left:50%;top:18%;width:150%;aspect-ratio:1;translate:-50% 0;z-index:-1;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.38),transparent 62%);opacity:.6;transition:opacity .3s}
+.bust{position:absolute;left:50%;bottom:118px;width:min(150%,300px);translate:-50% 0;transform-origin:50% 100%;
+  transition:transform .35s cubic-bezier(.3,1.6,.5,1),filter .3s;filter:drop-shadow(0 10px 0 rgba(0,0,0,.18))}
+.bust svg,.bust img{display:block;width:100%;height:auto}
+.tag{position:relative;z-index:2;width:calc(100% - 20px);margin:0 10px 12px;padding:12px 10px 10px;border-radius:16px;text-align:center;
+  background:rgba(18,12,36,.82);box-shadow:inset 0 0 0 2px rgba(255,255,255,.14)}
+.tag svg{width:26px;height:26px;display:block;margin:0 auto 4px;fill:var(--l)}
+.tag strong{display:block;font:400 clamp(16px,1.6vw,21px)/1.1 "Paytone One",system-ui,sans-serif;white-space:nowrap}
+.tag span{display:block;font-size:14px;color:var(--soft);line-height:1.3;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row:hover li,.row:focus-within li{flex-grow:.85}
+.row li:hover,.row li:focus-within{flex-grow:1.7}
+.p:hover .bust,.p:focus-visible .bust,.p.on .bust{transform:translateY(-14px) scale(1.14)}
+.p:hover::after,.p:focus-visible::after,.p.on::after{opacity:1}
+.p:focus-visible{box-shadow:inset 0 3px 0 var(--l),0 0 0 4px #fff8ee}
+.row:hover .p:not(:hover) .bust{filter:drop-shadow(0 10px 0 rgba(0,0,0,.18)) saturate(.7) brightness(.85)}
+.yt{--c:#ef6a6a;--d:#b23d3d;--l:#ffa3a3}
+.as{--c:#19b3a1;--d:#0f7f72;--l:#6fe0d2}
+.gp{--c:#ffc94a;--d:#c98f12;--l:#ffe9a8}
+.gh{--c:#8b52c2;--d:#5b2f86;--l:#b994ea}
+.ig{--c:#ff5d8f;--d:#c93468;--l:#ffb3cb}
+.sv{--c:#3a7fd6;--d:#22508f;--l:#9cc6ff}
+.li{--c:#5b6b9a;--d:#3a4670;--l:#aab8e6}
+.md{--c:#ff8a3d;--d:#c45a14;--l:#ffc59c}
+main{flex-direction:column;gap:12px;flex:1 0 auto}
+header,footer{flex:none}
+.minor{height:clamp(130px,18vh,170px)}
+.minor .p{flex-direction:row;justify-content:flex-end;align-items:center}
+.minor .p::after{left:22%;top:-40%;width:60%}
+.minor .bust{left:6%;bottom:-16px;width:clamp(130px,13vw,170px);translate:0 0}
+.minor .p:hover .bust,.minor .p:focus-visible .bust,.minor .p.on .bust{transform:translateY(-6px) scale(1.1)}
+.minor .tag{width:auto;flex:0 1 56%;margin:0 14px 0 0;padding:10px 14px;text-align:left;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center}
+.minor .tag svg{grid-row:span 2;margin:0}
+.minor .tag span{display:block}
+.you{display:none;position:absolute;top:12px;left:50%;translate:-50% 0;z-index:3;white-space:nowrap;font-size:13px;font-weight:700;
+  padding:2px 10px;border-radius:99px;background:#fff8ee;color:#2a1840}
+.mine .you{display:block}
+footer{text-align:center;color:#8f7fae;font-size:14px;padding:4px 16px 24px}
+@media(max-width:900px){.row{gap:8px}.tag span{display:none}.bust{bottom:96px}}
+@media(max-width:600px),(max-width:1000px) and (orientation:portrait){
+  header{padding:clamp(22px,5vw,40px) 16px 18px}
+  main{padding:0 max(14px,env(safe-area-inset-left,0px)) 20px}
+  .row{flex-direction:column;height:auto;gap:10px;max-width:640px}
+  .row li,.row:hover li,.row li:hover,.row:focus-within li,.row li:focus-within{flex:none}
+  .p{flex-direction:row;justify-content:flex-end;align-items:center;height:clamp(96px,12.5svh,128px);border-radius:20px}
+  .p::after{left:22%;top:-40%;width:70%}
+  .bust{left:max(4%,8px);bottom:-14px;width:clamp(108px,30vw,150px);translate:0 0}
+  .p:hover .bust,.p:focus-visible .bust,.p.on .bust{transform:translateY(-6px) scale(1.12)}
+  .tag{width:auto;flex:0 1 58%;margin:0 12px 0 0;padding:10px 14px;text-align:left;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center}
+  .tag svg{grid-row:span 2;margin:0;width:24px;height:24px}
+  .tag strong{font-size:clamp(17px,4.6vw,21px)}
+  .tag span{display:block;font-size:13px;margin-top:1px}
+  .you{left:auto;right:14px;top:8px;translate:0 0;font-size:12px}
+  .minor .p{height:clamp(80px,10svh,100px)}
+  .minor .bust{width:clamp(96px,26vw,124px)}
+}
+@media(prefers-reduced-motion:reduce){.row li,.bust,.p::after{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bilal Emre Gürkan</h1>
+  <p class="lead">Indie game dev · maker of <b>Cheer Stack</b></p>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- base bust: head and shoulders, drawn like the sketch -->
+    <symbol id="b" viewBox="0 0 200 210">
+      <path d="M12 210 C14 160 44 136 78 128 L122 128 C156 136 186 160 188 210 Z" fill="var(--d)"/>
+      <path d="M78 128 C70 150 72 176 78 210 L12 210 C14 160 44 136 78 128 Z" fill="rgba(0,0,0,.12)"/>
+      <path d="M84 104 h32 v30 c-10 8 -22 8 -32 0 Z" fill="var(--d)"/>
+      <circle cx="100" cy="68" r="44" fill="var(--d)"/>
+      <path d="M62 50 a44 44 0 0 1 60 -24" stroke="var(--l)" stroke-width="5" fill="none" stroke-linecap="round" opacity=".7"/>
+      <path d="M40 150 C56 138 70 132 80 130" stroke="var(--l)" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+  <ul class="row" id="row"></ul>
+  <ul class="row minor" id="sub"></ul>
+</main>
+
+<footer>© 2026 Sailvew · Cheer Stack is free on iPhone and Android</footer>
+
+<script>
+{
+  const props = {
+    // headphones + mic
+    yt: '<path d="M52 70 a48 48 0 0 1 96 0" stroke="#2a1840" stroke-width="9" fill="none"/><rect x="44" y="62" width="18" height="30" rx="8" fill="#2a1840"/><rect x="138" y="62" width="18" height="30" rx="8" fill="#2a1840"/><path d="M150 90 c0 20 -14 30 -34 30" stroke="#2a1840" stroke-width="5" fill="none"/><circle cx="114" cy="120" r="7" fill="#2a1840"/>',
+    // iPhone held up
+    as: '<rect x="104" y="136" width="40" height="70" rx="9" fill="#2a1840" transform="rotate(-8 124 171)"/><rect x="109" y="143" width="30" height="54" rx="4" fill="var(--l)" transform="rotate(-8 124 171)"/>',
+    // Android phone held up
+    gp: '<g transform="rotate(8 76 171)"><rect x="56" y="136" width="40" height="70" rx="6" fill="#2a1840"/><rect x="60" y="142" width="32" height="56" rx="2" fill="var(--l)"/><path d="M70 162 l14 8 l-14 8 Z" fill="#2a1840"/></g>',
+    // glasses + laptop
+    gh: '<circle cx="84" cy="70" r="12" stroke="#2a1840" stroke-width="5" fill="none"/><circle cx="116" cy="70" r="12" stroke="#2a1840" stroke-width="5" fill="none"/><path d="M96 70 h8" stroke="#2a1840" stroke-width="5"/><path d="M48 168 h104 l14 42 H34 Z" fill="#2a1840"/><path d="M90 184 l-8 8 l8 8 M110 184 l8 8 l-8 8" stroke="var(--l)" stroke-width="4" fill="none" stroke-linecap="round"/>',
+    // selfie phone on a raised arm
+    ig: '<path d="M150 160 C158 140 156 118 146 100" stroke="var(--d)" stroke-width="18" fill="none" stroke-linecap="round"/><rect x="128" y="58" width="32" height="52" rx="8" fill="#2a1840" transform="rotate(14 144 84)"/><circle cx="142" cy="72" r="5" fill="var(--l)"/>',
+    // gamepad
+    sv: '<path d="M56 160 h88 a22 22 0 0 1 0 44 c-12 0 -18 -10 -26 -10 h-36 c-8 0 -14 10 -26 10 a22 22 0 0 1 0 -44 Z" fill="#2a1840"/><path d="M66 182 h20 M76 172 v20" stroke="var(--l)" stroke-width="5" stroke-linecap="round"/><circle cx="128" cy="176" r="5" fill="var(--l)"/><circle cx="140" cy="188" r="5" fill="var(--l)"/>'
+  };
+  // LinkedIn: blazer lapels and tie; Medium: coffee cup and pen
+  props.li = '<path d="M78 130 L100 176 L122 130 L136 134 L100 210 L64 134 Z" fill="#2a1840"/><path d="M93 132 h14 l-3 10 l6 40 l-10 14 l-10 -14 l6 -40 Z" fill="var(--l)"/>';
+  props.md = '<rect x="52" y="152" width="34" height="40" rx="6" fill="#2a1840"/><path d="M86 160 c14 0 14 22 0 22" stroke="#2a1840" stroke-width="6" fill="none"/><path d="M60 140 c4 -8 -4 -10 0 -18 M74 140 c4 -8 -4 -10 0 -18" stroke="var(--l)" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M136 58 l14 -22 l8 5 l-14 22 Z" fill="#2a1840"/>';
+  const icons = {
+    yt: '<path d="M3 7.5C3 5.6 4.6 4 6.5 4h11C19.4 4 21 5.6 21 7.5v9c0 1.9-1.6 3.5-3.5 3.5h-11C4.6 20 3 18.4 3 16.5Z M10 8.8v6.4l5.6-3.2Z" fill-rule="evenodd"/>',
+    as: '<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v13h10V5Zm4 14.5a1 1 0 1 0 2 0a1 1 0 1 0-2 0Z" fill-rule="evenodd"/>',
+    gp: '<path d="M5 3.5v17c0 .6.7 1 1.2.7L20 13a1.1 1.1 0 0 0 0-2L6.2 2.8C5.7 2.5 5 2.9 5 3.5Z"/>',
+    gh: '<path d="M8.6 6.2 3 12l5.6 5.8 1.5-1.4L5.8 12l4.3-4.4Zm6.8 0-1.5 1.4 4.3 4.4-4.3 4.4 1.5 1.4L21 12Z"/>',
+    ig: '<path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm5 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 0 1 0-7Zm0 2a1.5 1.5 0 1 0 0 3a1.5 1.5 0 0 0 0-3ZM17 6a1 1 0 1 1 0 2a1 1 0 0 1 0-2Z" fill-rule="evenodd"/>',
+    li: '<path d="M9 4h6a2 2 0 0 1 2 2v1h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V6a2 2 0 0 1 2-2Zm0 3h6V6H9Zm-4 3v8h14v-8Z" fill-rule="evenodd"/>',
+    md: '<path d="M5 3h10l4 4v14H5Zm2 2v14h10V8h-3V5Zm2 6h6v1.6H9Zm0 3h6v1.6H9Z" fill-rule="evenodd"/>',
+    sv: '<path d="M7 7h10a5 5 0 0 1 4.6 7l-1.2 2.8a2.4 2.4 0 0 1-4 .6L15 16H9l-1.4 1.4a2.4 2.4 0 0 1-4-.6L2.4 14A5 5 0 0 1 7 7Zm0 3v1.2H5.8v1.6H7V14h1.6v-1.2h1.2v-1.6H8.6V10Zm8.5 0a1 1 0 1 0 0 2a1 1 0 0 0 0-2Zm2 2a1 1 0 1 0 0 2a1 1 0 0 0 0-2Z" fill-rule="evenodd"/>'
+  };
+  // img: path to the real portrait PNG once it exists (transparent background, bust framed like the sketch)
+  const links = [
+    {k:'yt', name:'YouTube',     note:'Devlogs and videos', href:'https://www.youtube.com/channel/UCKZkI-JvddYIwBaDpfjbB8A', img:'web/yt.png'},
+    {k:'as', name:'App Store',   note:'Cheer Stack for iPhone',  href:'https://apps.apple.com/app/id6836919241', img:'web/as.png'},
+    {k:'gp', name:'Google Play', note:'Cheer Stack for Android', href:'https://play.google.com/store/apps/details?id=com.sailvew.cheerstack', img:'web/gp.png'},
+    {k:'gh', name:'GitHub',      note:'Code and side projects',  href:'https://github.com/bilalemregrkn', img:'web/gh.png'},
+    {k:'ig', name:'Instagram',   note:'@bilalemregrkn',          href:'https://instagram.com/bilalemregrkn', img:'web/ig.png'},
+    {k:'sv', name:'All my games',note:'Sailvew on Google Play',  href:'https://play.google.com/store/apps/developer?id=Sailvew', img:'web/sv.png'},
+    {k:'li', name:'LinkedIn',    note:'Work and experience',     href:'https://www.linkedin.com/in/bilal-emre-g%C3%BCrkan-a5218413b/', img:'web/li.png', small:true},
+    {k:'md', name:'Medium',      note:'Writing about game dev',  href:'https://bilalemregrkn.medium.com/', img:'web/md.png', small:true}
+  ];
+  const ua = navigator.userAgent || '';
+  const ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  const mine = ios ? 'as' : android ? 'gp' : '';
+  const card = l => {
+    const art = l.img
+      ? `<img src="${l.img}" alt="">`
+      : `<svg viewBox="0 0 200 210" aria-hidden="true"><use href="#b"/>${props[l.k]}</svg>`;
+    return `<li><a class="p ${l.k}${l.k === mine ? ' mine' : ''}" href="${l.href}" target="_blank" rel="noopener">
+      <span class="you">For your phone</span>
+      <span class="bust">${art}</span>
+      <span class="tag"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[l.k]}</svg><strong>${l.name}</strong><span>${l.note}</span></span>
+    </a></li>`;
+  };
+  const rows = [document.getElementById('row'), document.getElementById('sub')];
+  rows[0].innerHTML = links.filter(l => !l.small).map(card).join('');
+  rows[1].innerHTML = links.filter(l => l.small).map(card).join('');
+  // touch: bring the character forward while the finger is down
+  const off = () => document.querySelectorAll('.p.on').forEach(p => p.classList.remove('on'));
+  for (const r of rows) {
+    r.addEventListener('pointerdown', e => { const p = e.target.closest('.p'); if (p) p.classList.add('on'); });
+    r.addEventListener('pointerup', () => setTimeout(off, 220));
+    r.addEventListener('pointercancel', off);
+    r.addEventListener('pointerleave', off);
+  }
+}
+</script>
+</body>
+</html>
