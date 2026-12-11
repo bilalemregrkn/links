@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bilal Emre Gürkan links</title>
-<meta name="claude:search" content="A personal link-in-bio page for an indie game developer. Six tall coloured panels stand side by side (stacked as wide bands on a phone held upright), each with a big head-and-shoulders portrait and a link below it: YouTube, App Store, Google Play, GitHub, Instagram and a Google Play developer page, with LinkedIn and Medium in a smaller second row. Hovering or tapping a panel brings its character forward. Similar to a Linktree or bio.link page, styled like a cartoon game menu.">
+<meta name="claude:search" content="A personal link-in-bio page for an indie game developer. Six tall coloured panels stand side by side (stacked as wide bands on a phone held upright), each with a big head-and-shoulders portrait and a link below it: YouTube, App Store, Google Play, GitHub, Instagram and a Google Play developer page, with TikTok, LinkedIn and Medium in a smaller second row. Hovering or tapping a panel brings its character forward. Similar to a Linktree or bio.link page, styled like a cartoon game menu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Paytone+One&display=swap" rel="stylesheet">
@@ -55,6 +55,7 @@ main{flex:1;display:flex;padding:0 max(3vw,16px) 24px}
 .gh{--c:#8b52c2;--d:#5b2f86;--l:#b994ea}
 .ig{--c:#ff5d8f;--d:#c93468;--l:#ffb3cb}
 .sv{--c:#3a7fd6;--d:#22508f;--l:#9cc6ff}
+.tt{--c:#22c3c9;--d:#0f858c;--l:#a6f6f3}
 .li{--c:#5b6b9a;--d:#3a4670;--l:#aab8e6}
 .md{--c:#ff8a3d;--d:#c45a14;--l:#ffc59c}
 main{flex-direction:column;gap:12px;flex:1 0 auto}
@@ -144,6 +145,7 @@ footer{text-align:center;color:#8f7fae;font-size:14px;padding:4px 16px 24px}
     gp: '<path d="M5 3.5v17c0 .6.7 1 1.2.7L20 13a1.1 1.1 0 0 0 0-2L6.2 2.8C5.7 2.5 5 2.9 5 3.5Z"/>',
     gh: '<path d="M8.6 6.2 3 12l5.6 5.8 1.5-1.4L5.8 12l4.3-4.4Zm6.8 0-1.5 1.4 4.3 4.4-4.3 4.4 1.5 1.4L21 12Z"/>',
     ig: '<path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm0 2a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm5 3.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 0 1 0-7Zm0 2a1.5 1.5 0 1 0 0 3a1.5 1.5 0 0 0 0-3ZM17 6a1 1 0 1 1 0 2a1 1 0 0 1 0-2Z" fill-rule="evenodd"/>',
+    tt: '<path d="M9 4.5 20 2v12.5a3 3 0 1 1-2-2.8V6.6l-7 1.6v8.3a3 3 0 1 1-2-2.8Z"/>',
     li: '<path d="M9 4h6a2 2 0 0 1 2 2v1h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h3V6a2 2 0 0 1 2-2Zm0 3h6V6H9Zm-4 3v8h14v-8Z" fill-rule="evenodd"/>',
     md: '<path d="M5 3h10l4 4v14H5Zm2 2v14h10V8h-3V5Zm2 6h6v1.6H9Zm0 3h6v1.6H9Z" fill-rule="evenodd"/>',
     sv: '<path d="M7 7h10a5 5 0 0 1 4.6 7l-1.2 2.8a2.4 2.4 0 0 1-4 .6L15 16H9l-1.4 1.4a2.4 2.4 0 0 1-4-.6L2.4 14A5 5 0 0 1 7 7Zm0 3v1.2H5.8v1.6H7V14h1.6v-1.2h1.2v-1.6H8.6V10Zm8.5 0a1 1 0 1 0 0 2a1 1 0 0 0 0-2Zm2 2a1 1 0 1 0 0 2a1 1 0 0 0 0-2Z" fill-rule="evenodd"/>'
@@ -155,7 +157,8 @@ footer{text-align:center;color:#8f7fae;font-size:14px;padding:4px 16px 24px}
     {k:'gp', name:'Google Play', note:'Cheer Stack for Android', href:'https://play.google.com/store/apps/details?id=com.sailvew.cheerstack', img:'web/gp.png'},
     {k:'gh', name:'GitHub',      note:'Code and side projects',  href:'https://github.com/bilalemregrkn', img:'web/gh.png'},
     {k:'ig', name:'Instagram',   note:'@bilalemregrkn',          href:'https://instagram.com/bilalemregrkn', img:'web/ig.png'},
-    {k:'sv', name:'All my games',note:'More games on Google Play', href:'https://play.google.com/store/apps/developer?id=Bilal+Emre+G%C3%BCrkan', img:'web/sv.png'},
+    {k:'sv', name:'All my games',note:'More games on Play',       href:'https://play.google.com/store/apps/developer?id=Bilal+Emre+G%C3%BCrkan', img:'web/sv.png'},
+    {k:'tt', name:'TikTok',      note:'@bilalemregrkn',          href:'https://www.tiktok.com/@bilalemregrkn', img:'web/tt.png', small:true},
     {k:'li', name:'LinkedIn',    note:'Work and experience',     href:'https://www.linkedin.com/in/bilal-emre-g%C3%BCrkan-a5218413b/', img:'web/li.png', small:true},
     {k:'md', name:'Medium',      note:'Writing about game dev',  href:'https://bilalemregrkn.medium.com/', img:'web/md.png', small:true}
   ];
